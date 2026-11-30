@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: Larichie E. Tan / Janine B. Tupac
+# Authors: 
 # Section: 9-Potassium
 
 from abc import ABC, abstractmethod
@@ -37,10 +37,7 @@ class Vehicle(ABC):
 
 
 # ===== Jeepney class (Developer A) =====
-class Jeepney(Vehicle):
-    def __init__(self, plate_number, capacity, route):
-        super().__init__(plate_number, capacity)
-        self.__route = route
+
 
     def get_route(self):
         return self.__route
