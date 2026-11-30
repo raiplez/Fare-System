@@ -56,9 +56,6 @@ class Jeepney(Vehicle):
     def describe(self):
         return f"Jeepney {self.get_plate_number()} | Route: {self.__route} | Seats: {self.get_capacity()}"
 
-j = Jeepney("ABC 123", 20, "Divisoria")
-j.describe
-j.compute_fare(10)
 # ===== Tricycle class (Developer B) =====
 
 
