@@ -56,6 +56,21 @@ class Jeepney(Vehicle):
     def describe(self):
         return f"Jeepney {self.get_plate_number()} | Route: {self.__route} | Seats: {self.get_capacity()}"
 
+
+    def get_route(self):
+        return self.__route
+
+    def set_route(self, route):
+        self.__route = route
+
+    def compute_fare(self, distance_km):
+        if distance_km <= 4:
+            return 13.00
+        return round(13.00 + (distance_km - 4) * 1.80, 2)
+
+    def describe(self):
+        return f"Jeepney {self.get_plate_number()} | Route: {self.__route} | Seats: {self.get_capacity()}"
+
 # ===== Tricycle class (Developer B) =====
 # ===== Tricycle class (Developer B) =====
 class Tricycle(Vehicle):
